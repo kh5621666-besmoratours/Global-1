@@ -89,16 +89,43 @@ export function TopBar({ lang, dict }) {
 
         <div className="py-4 px-4 flex flex-col items-center justify-center text-center bg-gradient-to-b from-[#F5EFE6] to-besmora-beige">
           <Link href={`/${lang}`} className="flex flex-col items-center">
-            <svg className="h-20 w-24 mb-1 drop-shadow" viewBox="0 0 200 160" fill="none" xmlns="http://w3.org">
-  <circle cx="100" cy="80" r="68" stroke="#D4AF37" strokeWidth="4" fill="#FAF5EC" />
-  <circle cx="100" cy="80" r="60" stroke="#0B1D3A" strokeWidth="2" strokeDasharray="4 3" />
-  <polygon points="38,118 82,58 126,118" fill="#D4AF37" />
-  <polygon points="82,58 126,118 96,118" fill="#9A7B3E" />
-  <polygon points="96,118 130,72 164,118" fill="#C5A059" />
-  <rect x="132" y="54" width="8" height="44" rx="2" fill="#0B1D3A" />
-  <polygon points="128,54 144,54 136,42" fill="#D4AF37" />
-  <path d="M28 72 C65 40, 125 32, 174 46" stroke="#0B1D3A" strokeWidth="3.5" strokeLinecap="round" />
-  <polygon points="178,46 162,40 166,52" fill="#D4AF37" />
+      
+<svg className="h-24 w-32 mb-1" viewBox="0 0 220 150" fill="none" xmlns="http://w3.org">
+  {/* الكرة الأرضية الكحلي */}
+  <circle cx="88" cy="86" r="36" stroke="#0B1D3A" strokeWidth="3.5" />
+  <ellipse cx="88" cy="86" rx="16" ry="36" stroke="#0B1D3A" strokeWidth="2.8" />
+  <path d="M53 76 Q88 84 123 76" stroke="#0B1D3A" strokeWidth="2.8" />
+  <path d="M53 96 Q88 104 123 96" stroke="#0B1D3A" strokeWidth="2.8" />
+  {/* مسار الطيران الدائري حول الكرة */}
+  <path d="M52 64 C32 82, 48 112, 92 104 C122 98, 134 78, 120 66" stroke="#0B1D3A" strokeWidth="3.2" strokeLinecap="round" />
+  <path d="M44 74 C36 90, 44 106, 62 114" stroke="#0B1D3A" strokeWidth="2.5" strokeLinecap="round" />
+  {/* الطيارة الكحلي */}
+  <g transform="translate(64, 24) rotate(-22)">
+    <path d="M0 18 L18 14 L24 2 L29 2 L26 13 L42 10 L47 4 L51 5 L47 13 L51 19 L47 20 L42 15 L26 18 L29 29 L24 29 L18 19 L0 21 Z" fill="#0B1D3A" />
+  </g>
+  {/* تمثال الحرية الكحلي */}
+  <g stroke="#0B1D3A" strokeWidth="2.8" strokeLinecap="round" strokeLinejoin="round">
+    {/* الشعلة والذراع المرفوعة */}
+    <path d="M135 58 L135 32" strokeWidth="3.5" />
+    <path d="M131 32 L139 32 L137 26 L133 26 Z" fill="#0B1D3A" />
+    <path d="M135 24 C132 20, 134 15, 136 13 C138 16, 139 20, 135 24 Z" fill="#0B1D3A" />
+    {/* الرأس والتاج */}
+    <circle cx="150" cy="44" r="5.5" fill="#FAF5EC" />
+    <path d="M144 39 L141 34 M147 37 L146 31 M150 36 L150 30 M153 37 L154 31 M156 39 L159 34" strokeWidth="2" />
+    {/* الجسم والكتاب */}
+    <path d="M135 48 Q144 52 150 51 L158 55 L162 66 L155 70" />
+    <rect x="155" y="61" width="7" height="9" rx="1" fill="#FAF5EC" />
+    <path d="M143 52 L141 72 M153 53 L155 72" />
+  </g>
+  {/* الهرم الذهبي الهندسي */}
+  <g stroke="#C5A059" strokeWidth="3.2" strokeLinejoin="round" fill="#FAF5EC">
+    <polygon points="104,124 146,66 188,124" />
+    <polygon points="117,117 146,77 175,117" strokeWidth="2.6" />
+    <polygon points="130,110 146,88 162,110" strokeWidth="2.2" />
+    <line x1="146" y1="66" x2="146" y2="124" strokeWidth="2.8" />
+    <line x1="126" y1="95" x2="166" y2="95" strokeWidth="2.4" />
+    <line x1="115" y1="109" x2="177" y2="109" strokeWidth="2.4" />
+  </g>
 </svg>
 
             <span className="text-3xl md:text-4xl font-serif font-extrabold tracking-widest text-[#0B1D3A]">
