@@ -89,14 +89,18 @@ export function TopBar({ lang, dict }) {
 
         <div className="py-4 px-4 flex flex-col items-center justify-center text-center bg-gradient-to-b from-[#F5EFE6] to-besmora-beige">
           <Link href={`/${lang}`} className="flex flex-col items-center">
-            <img
-              src="https://github.com"
+            <svg className="h-20 w-24 mb-1 drop-shadow" viewBox="0 0 200 160" fill="none" xmlns="http://w3.org">
+  <circle cx="100" cy="80" r="68" stroke="#D4AF37" strokeWidth="4" fill="#FAF5EC" />
+  <circle cx="100" cy="80" r="60" stroke="#0B1D3A" strokeWidth="2" strokeDasharray="4 3" />
+  <polygon points="38,118 82,58 126,118" fill="#D4AF37" />
+  <polygon points="82,58 126,118 96,118" fill="#9A7B3E" />
+  <polygon points="96,118 130,72 164,118" fill="#C5A059" />
+  <rect x="132" y="54" width="8" height="44" rx="2" fill="#0B1D3A" />
+  <polygon points="128,54 144,54 136,42" fill="#D4AF37" />
+  <path d="M28 72 C65 40, 125 32, 174 46" stroke="#0B1D3A" strokeWidth="3.5" strokeLinecap="round" />
+  <polygon points="178,46 162,40 166,52" fill="#D4AF37" />
+</svg>
 
-
-
-              alt="Besmora Tours Logo"
-              className="h-20 w-auto object-contain mb-1 mix-blend-multiply"
-            />
             <span className="text-3xl md:text-4xl font-serif font-extrabold tracking-widest text-[#0B1D3A]">
               BESMORA
             </span>
