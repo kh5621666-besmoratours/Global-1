@@ -1,4 +1,4 @@
-(Enter file contents here)
+
 const dictionaries = {
   en: {
     nav: { home: "Home", about: "About Us", tours: "VIP Tours", terms: "Terms & Contact" },
