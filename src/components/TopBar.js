@@ -1,7 +1,7 @@
 "use client";
 import React, { useState, useEffect } from "react";
 import Link from "next/link";
-import { Globe, ShoppingCart, HelpCircle, X, Trash2 } from "lucide-react";
+import { Globe, ShoppingCart, HelpCircle, Trash2 } from "lucide-react";
 import { languagesList } from "../i18n-config";
 
 export function TopBar({ lang, dict }) {
