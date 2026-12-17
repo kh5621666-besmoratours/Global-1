@@ -90,7 +90,8 @@ export function TopBar({ lang, dict }) {
         <div className="py-4 px-4 flex flex-col items-center justify-center text-center bg-gradient-to-b from-[#F5EFE6] to-besmora-beige">
           <Link href={`/${lang}`} className="flex flex-col items-center">
             <img
-              src="/IMG_20260217_152536.jpg"
+              src="https://github.com"
+
 
 
               alt="Besmora Tours Logo"
